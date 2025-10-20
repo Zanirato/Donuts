@@ -116,6 +116,7 @@ $historico = $stmt_historico->fetchAll();
     <meta charset="UTF-8" />
     <title>Gestão de Estoque</title>
     <link rel="stylesheet" href="style.css">
+    
 </head>
 <body>
 <?php require_once 'header.php'; ?>
