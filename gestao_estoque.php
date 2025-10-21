@@ -1,3 +1,4 @@
+<!-- Interface gestão de estoque (gestao_estoque.php): Gestão de estoque e movimentações -->
 <!-- Décima primeira página que deve ser feita -->
 <?php
 session_start();

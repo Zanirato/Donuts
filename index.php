@@ -1,4 +1,5 @@
 <?php
+// Interface de autenticação de usuários (Login): Tela de login - ponto de entrada
 // Segunda página que deve ser criada
 
 // Inicia sessão e importa lógica de autenticação

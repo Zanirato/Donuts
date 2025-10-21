@@ -1,4 +1,5 @@
 <?php 
+// Interface de autenticação de usuários (Login): Funções de login, logout e verificação de sessão
 // Terceira página que deve ser criada
 require_once 'db.php';
 

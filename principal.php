@@ -1,6 +1,7 @@
 <?php
+// Interface principal do sistema (principal.php): Interface principal após login
 // Sexto arquivo que deve ser criado
-session_start();
+session_start(); 
 require_once 'autenticacao.php';
 verifica_login(); // Garante que só usuários logados acessem
 require_once 'header.php';

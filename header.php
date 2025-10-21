@@ -1,4 +1,5 @@
-<!-- Sétima -->
+<!-- Sétima página a ser feita -->
+<!-- Interface principal do sistema (principal.php): Cabeçalho comum das páginas -->
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>

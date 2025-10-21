@@ -1,5 +1,5 @@
 <?php
-
+// Interface de autenticação de usuários (Login): Conexão e inicialização do banco
 // Primeira página que deve ser criada
 
 // Função centralizada para conexão com o banco de dados Via PDO

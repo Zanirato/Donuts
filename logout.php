@@ -1,4 +1,5 @@
 <?php
+// Interface principal do sistema (principal.php): Script para encerrar a sessão do usuário
 // Oitava página que deve ser criada
 session_start();
 require_once 'autenticacao.php'; 

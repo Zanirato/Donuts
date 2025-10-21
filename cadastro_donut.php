@@ -1,4 +1,5 @@
 <?php 
+// Interface cadastro das comidas (cadastro_donut.php): Gerenciamento de comidas CRUD
 // Nona página que deve ser criada
 session_start();
 require_once 'autenticacao.php';
